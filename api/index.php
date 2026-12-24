@@ -77,6 +77,7 @@
 <!DOCTYPE html>
 <html>
   <head>
+    <title>Shooter game</title>
     <meta name="viewport" width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0>
     <script>
     /* Optional error reports: an uncaught error is sent to /api/client-error, which forwards it
